@@ -1,0 +1,4 @@
+[
+  { "nombre": "Abrigo mujer", "precio": 39.99, "imagen": "img/abrigo.avif" },
+  { "nombre": "Vestido fiesta", "precio": 49.95, "imagen": "img/vestido.avif" }
+]
