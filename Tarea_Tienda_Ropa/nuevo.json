@@ -1,0 +1,16 @@
+[
+  { "nombre": "Calcetines simpsons", "precio": 7.95, "ruta_imagen": "static/img/products/calcetines_Lisa.jpg" },
+  { "nombre": "Pack calcetines naranja", "precio": 12.95, "ruta_imagen": "static/img/products/calcetines_Lisa.jpg" },
+  { "nombre": "Chaqueta One Piece", "precio": 59.95, "ruta_imagen": "static/img/products/chaqueta_OnePiece.jpg" },
+  { "nombre": "Chaqueta morada", "precio": 64.95, "ruta_imagen": "static/img/products/chaqueta_OnePiece.jpg" },
+  { "nombre": "Abrigo mujer 2", "precio": 39.99, "ruta_imagen": "static/img/products/eugoods_57_489429_3x4.avif" },
+  { "nombre": "Abrigo mujer de plumas", "precio": 69.99, "ruta_imagen": "static/img/products/eugoods_57_489429_3x4.avif" },
+  { "nombre": "Jersey Bulma", "precio": 34.95, "ruta_imagen": "static/img/products/jersey_Bulma.jpg" },
+  { "nombre": "Jersey edición especial", "precio": 36.95, "ruta_imagen": "static/img/products/jersey_Bulma.jpg" },
+  { "nombre": "Jersey navideño Lisa", "precio": 34.95, "ruta_imagen": "static/img/products/jersey_Lisa.jpg" },
+  { "nombre": "Jersey Lisa amarillo", "precio": 32.95, "ruta_imagen": "static/img/products/jersey_Lisa.jpg" },
+  { "nombre": "Manta Gengar", "precio": 29.95, "ruta_imagen": "static/img/products/Manta_Gengar.jpg" },
+  { "nombre": "Manta Gengar con capucha", "precio": 39.95, "ruta_imagen": "static/img/products/Manta_Gengar.jpg" },
+  { "nombre": "Sudadera Friends", "precio": 27.95, "ruta_imagen": "static/img/products/sudadera_Friends.jpg" },
+  { "nombre": "Sudadera Friends blanca", "precio": 29.95, "ruta_imagen": "static/img/products/sudadera_Friends.jpg" }
+]
